@@ -1,0 +1,533 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		55B56C6E2F20650800E5D597 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C6D2F20650800E5D597 /* ContentView.swift */; };
+		55B56C712F20654C00E5D597 /* SilvaHubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C702F20654C00E5D597 /* SilvaHubApp.swift */; };
+		55B56C762F20658000E5D597 /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C742F20658000E5D597 /* FirebaseService.swift */; };
+		55B56C792F20658F00E5D597 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C772F20658F00E5D597 /* NotificationManager.swift */; };
+		55B56C7F2F20659D00E5D597 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C7A2F20659D00E5D597 /* AuthViewModel.swift */; };
+		55B56C802F20659D00E5D597 /* CalendarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C7B2F20659D00E5D597 /* CalendarViewModel.swift */; };
+		55B56C812F20659D00E5D597 /* FamilyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C7C2F20659D00E5D597 /* FamilyViewModel.swift */; };
+		55B56C822F20659D00E5D597 /* FinanceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C7D2F20659D00E5D597 /* FinanceViewModel.swift */; };
+		55B56C912F2065A800E5D597 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C862F2065A800E5D597 /* CalendarView.swift */; };
+		55B56C922F2065A800E5D597 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C832F2065A800E5D597 /* LoginView.swift */; };
+		55B56C932F2065A800E5D597 /* AddTransactionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C8A2F2065A800E5D597 /* AddTransactionView.swift */; };
+		55B56C942F2065A800E5D597 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C8E2F2065A800E5D597 /* SettingsView.swift */; };
+		55B56C952F2065A800E5D597 /* BudgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C8B2F2065A800E5D597 /* BudgetView.swift */; };
+		55B56C962F2065A800E5D597 /* AddEventView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C852F2065A800E5D597 /* AddEventView.swift */; };
+		55B56C972F2065A800E5D597 /* EventDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C872F2065A800E5D597 /* EventDetailView.swift */; };
+		55B56C982F2065A800E5D597 /* FinanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C8C2F2065A800E5D597 /* FinanceView.swift */; };
+		55B56C9D2F2065B300E5D597 /* Finance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C9A2F2065B300E5D597 /* Finance.swift */; };
+		55B56C9E2F2065B300E5D597 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C9B2F2065B300E5D597 /* User.swift */; };
+		55B56C9F2F2065B300E5D597 /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C992F2065B300E5D597 /* Event.swift */; };
+		55B56CA42F206B1A00E5D597 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 55B56CA32F206B1A00E5D597 /* GoogleService-Info.plist */; };
+		55B56CA72F206DF800E5D597 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 55B56CA62F206DF800E5D597 /* FirebaseAuth */; };
+		55B56CA92F206DF800E5D597 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 55B56CA82F206DF800E5D597 /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		55B56C5F2F20640900E5D597 /* SilvaHub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SilvaHub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		55B56C6D2F20650800E5D597 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		55B56C6F2F20653500E5D597 /* SilvaHub-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "SilvaHub-Bridging-Header.h"; sourceTree = "<group>"; };
+		55B56C702F20654C00E5D597 /* SilvaHubApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SilvaHubApp.swift; sourceTree = "<group>"; };
+		55B56C722F20655C00E5D597 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		55B56C742F20658000E5D597 /* FirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseService.swift; sourceTree = "<group>"; };
+		55B56C772F20658F00E5D597 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		55B56C7A2F20659D00E5D597 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		55B56C7B2F20659D00E5D597 /* CalendarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarViewModel.swift; sourceTree = "<group>"; };
+		55B56C7C2F20659D00E5D597 /* FamilyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FamilyViewModel.swift; sourceTree = "<group>"; };
+		55B56C7D2F20659D00E5D597 /* FinanceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceViewModel.swift; sourceTree = "<group>"; };
+		55B56C832F2065A800E5D597 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		55B56C852F2065A800E5D597 /* AddEventView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEventView.swift; sourceTree = "<group>"; };
+		55B56C862F2065A800E5D597 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		55B56C872F2065A800E5D597 /* EventDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventDetailView.swift; sourceTree = "<group>"; };
+		55B56C8A2F2065A800E5D597 /* AddTransactionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTransactionView.swift; sourceTree = "<group>"; };
+		55B56C8B2F2065A800E5D597 /* BudgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetView.swift; sourceTree = "<group>"; };
+		55B56C8C2F2065A800E5D597 /* FinanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceView.swift; sourceTree = "<group>"; };
+		55B56C8E2F2065A800E5D597 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		55B56C992F2065B300E5D597 /* Event.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Event.swift; sourceTree = "<group>"; };
+		55B56C9A2F2065B300E5D597 /* Finance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Finance.swift; sourceTree = "<group>"; };
+		55B56C9B2F2065B300E5D597 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		55B56CA32F206B1A00E5D597 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		55B56CAA2F2070CC00E5D597 /* SilvaHub-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "SilvaHub-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		55B56C5C2F20640900E5D597 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55B56CA72F206DF800E5D597 /* FirebaseAuth in Frameworks */,
+				55B56CA92F206DF800E5D597 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		55B56C562F20640900E5D597 = {
+			isa = PBXGroup;
+			children = (
+				55B56CAA2F2070CC00E5D597 /* SilvaHub-Info.plist */,
+				55B56C9C2F2065B300E5D597 /* Models */,
+				55B56C902F2065A800E5D597 /* Views */,
+				55B56C7E2F20659D00E5D597 /* ViewModels */,
+				55B56C782F20658F00E5D597 /* Utils */,
+				55B56C752F20658000E5D597 /* Services */,
+				55B56C722F20655C00E5D597 /* Info.plist */,
+				55B56C702F20654C00E5D597 /* SilvaHubApp.swift */,
+				55B56C6D2F20650800E5D597 /* ContentView.swift */,
+				55B56C602F20640900E5D597 /* Products */,
+				55B56C6F2F20653500E5D597 /* SilvaHub-Bridging-Header.h */,
+				55B56CA32F206B1A00E5D597 /* GoogleService-Info.plist */,
+			);
+			sourceTree = "<group>";
+		};
+		55B56C602F20640900E5D597 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				55B56C5F2F20640900E5D597 /* SilvaHub.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		55B56C752F20658000E5D597 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				55B56C742F20658000E5D597 /* FirebaseService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		55B56C782F20658F00E5D597 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				55B56C772F20658F00E5D597 /* NotificationManager.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		55B56C7E2F20659D00E5D597 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				55B56C7A2F20659D00E5D597 /* AuthViewModel.swift */,
+				55B56C7B2F20659D00E5D597 /* CalendarViewModel.swift */,
+				55B56C7C2F20659D00E5D597 /* FamilyViewModel.swift */,
+				55B56C7D2F20659D00E5D597 /* FinanceViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		55B56C842F2065A800E5D597 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				55B56C832F2065A800E5D597 /* LoginView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		55B56C882F2065A800E5D597 /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				55B56C852F2065A800E5D597 /* AddEventView.swift */,
+				55B56C862F2065A800E5D597 /* CalendarView.swift */,
+				55B56C872F2065A800E5D597 /* EventDetailView.swift */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
+		55B56C892F2065A800E5D597 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		55B56C8D2F2065A800E5D597 /* Finance */ = {
+			isa = PBXGroup;
+			children = (
+				55B56C8A2F2065A800E5D597 /* AddTransactionView.swift */,
+				55B56C8B2F2065A800E5D597 /* BudgetView.swift */,
+				55B56C8C2F2065A800E5D597 /* FinanceView.swift */,
+			);
+			path = Finance;
+			sourceTree = "<group>";
+		};
+		55B56C8F2F2065A800E5D597 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				55B56C8E2F2065A800E5D597 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		55B56C902F2065A800E5D597 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				55B56C842F2065A800E5D597 /* Auth */,
+				55B56C882F2065A800E5D597 /* Calendar */,
+				55B56C892F2065A800E5D597 /* Components */,
+				55B56C8D2F2065A800E5D597 /* Finance */,
+				55B56C8F2F2065A800E5D597 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		55B56C9C2F2065B300E5D597 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				55B56C992F2065B300E5D597 /* Event.swift */,
+				55B56C9A2F2065B300E5D597 /* Finance.swift */,
+				55B56C9B2F2065B300E5D597 /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		55B56C5E2F20640900E5D597 /* SilvaHub */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 55B56C6A2F20640A00E5D597 /* Build configuration list for PBXNativeTarget "SilvaHub" */;
+			buildPhases = (
+				55B56C5B2F20640900E5D597 /* Sources */,
+				55B56C5C2F20640900E5D597 /* Frameworks */,
+				55B56C5D2F20640900E5D597 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SilvaHub;
+			packageProductDependencies = (
+				55B56CA62F206DF800E5D597 /* FirebaseAuth */,
+				55B56CA82F206DF800E5D597 /* FirebaseFirestore */,
+			);
+			productName = SilvaHub;
+			productReference = 55B56C5F2F20640900E5D597 /* SilvaHub.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		55B56C572F20640900E5D597 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					55B56C5E2F20640900E5D597 = {
+						CreatedOnToolsVersion = 26.2;
+						LastSwiftMigration = 2620;
+					};
+				};
+			};
+			buildConfigurationList = 55B56C5A2F20640900E5D597 /* Build configuration list for PBXProject "SilvaHub" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 55B56C562F20640900E5D597;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				55B56CA52F206DF800E5D597 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 55B56C602F20640900E5D597 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				55B56C5E2F20640900E5D597 /* SilvaHub */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		55B56C5D2F20640900E5D597 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55B56CA42F206B1A00E5D597 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		55B56C5B2F20640900E5D597 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55B56C6E2F20650800E5D597 /* ContentView.swift in Sources */,
+				55B56C912F2065A800E5D597 /* CalendarView.swift in Sources */,
+				55B56C922F2065A800E5D597 /* LoginView.swift in Sources */,
+				55B56C932F2065A800E5D597 /* AddTransactionView.swift in Sources */,
+				55B56C942F2065A800E5D597 /* SettingsView.swift in Sources */,
+				55B56C952F2065A800E5D597 /* BudgetView.swift in Sources */,
+				55B56C962F2065A800E5D597 /* AddEventView.swift in Sources */,
+				55B56C972F2065A800E5D597 /* EventDetailView.swift in Sources */,
+				55B56C982F2065A800E5D597 /* FinanceView.swift in Sources */,
+				55B56C762F20658000E5D597 /* FirebaseService.swift in Sources */,
+				55B56C792F20658F00E5D597 /* NotificationManager.swift in Sources */,
+				55B56C7F2F20659D00E5D597 /* AuthViewModel.swift in Sources */,
+				55B56C802F20659D00E5D597 /* CalendarViewModel.swift in Sources */,
+				55B56C812F20659D00E5D597 /* FamilyViewModel.swift in Sources */,
+				55B56C822F20659D00E5D597 /* FinanceViewModel.swift in Sources */,
+				55B56C9D2F2065B300E5D597 /* Finance.swift in Sources */,
+				55B56C9E2F2065B300E5D597 /* User.swift in Sources */,
+				55B56C9F2F2065B300E5D597 /* Event.swift in Sources */,
+				55B56C712F20654C00E5D597 /* SilvaHubApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		55B56C682F20640A00E5D597 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		55B56C692F20640A00E5D597 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		55B56C6B2F20640A00E5D597 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5C492VV36M;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SilvaHub-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.talkfelipe.FamilyApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "SilvaHub-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		55B56C6C2F20640A00E5D597 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5C492VV36M;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SilvaHub-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.talkfelipe.FamilyApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "SilvaHub-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		55B56C5A2F20640900E5D597 /* Build configuration list for PBXProject "SilvaHub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				55B56C682F20640A00E5D597 /* Debug */,
+				55B56C692F20640A00E5D597 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		55B56C6A2F20640A00E5D597 /* Build configuration list for PBXNativeTarget "SilvaHub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				55B56C6B2F20640A00E5D597 /* Debug */,
+				55B56C6C2F20640A00E5D597 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		55B56CA52F206DF800E5D597 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		55B56CA62F206DF800E5D597 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 55B56CA52F206DF800E5D597 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		55B56CA82F206DF800E5D597 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 55B56CA52F206DF800E5D597 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 55B56C572F20640900E5D597 /* Project object */;
+}
