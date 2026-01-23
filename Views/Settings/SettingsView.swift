@@ -9,8 +9,8 @@ import SwiftUI
 
 struct SettingsView: View {
     @EnvironmentObject var authViewModel: AuthViewModel
-    @StateObject private var familyViewModel = FamilyViewModel()
     @ObservedObject var calendarViewModel: CalendarViewModel
+    @ObservedObject var familyViewModel: FamilyViewModel
     @State private var showingFamilySetup = false
     @State private var showingProfileEdit = false
 
@@ -121,11 +121,6 @@ struct SettingsView: View {
             }
             .sheet(isPresented: $showingProfileEdit) {
                 ProfileEditView()
-            }
-            .task {
-                if let familyId = authViewModel.currentUser?.familyId {
-                    await familyViewModel.loadFamilyMembers(familyId: familyId)
-                }
             }
         }
     }

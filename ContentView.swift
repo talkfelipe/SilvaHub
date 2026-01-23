@@ -39,7 +39,7 @@ struct MainTabView: View {
                     Label("Finance", systemImage: "dollarsign.circle")
                 }
 
-            SettingsView(calendarViewModel: calendarViewModel)
+            SettingsView(calendarViewModel: calendarViewModel, familyViewModel: familyViewModel)
                 .tabItem {
                     Label("Settings", systemImage: "gearshape")
                 }
