@@ -14,6 +14,14 @@ struct LoginView: View {
     @State private var name = ""
     @State private var isSignUp = false
 
+    // For presenting Google Sign-In
+    private var rootViewController: UIViewController? {
+        UIApplication.shared.connectedScenes
+            .compactMap { $0 as? UIWindowScene }
+            .flatMap { $0.windows }
+            .first { $0.isKeyWindow }?.rootViewController
+    }
+
     var body: some View {
         NavigationView {
             VStack(spacing: 20) {
@@ -93,6 +101,48 @@ struct LoginView: View {
                         .font(.footnote)
                         .foregroundColor(.blue)
                 }
+
+                // Divider
+                HStack {
+                    Rectangle()
+                        .fill(Color.gray.opacity(0.3))
+                        .frame(height: 1)
+                    Text("or")
+                        .font(.caption)
+                        .foregroundColor(.gray)
+                    Rectangle()
+                        .fill(Color.gray.opacity(0.3))
+                        .frame(height: 1)
+                }
+                .padding(.horizontal)
+                .padding(.vertical, 10)
+
+                // Google Sign-In Button
+                Button(action: {
+                    if let vc = rootViewController {
+                        Task {
+                            await authViewModel.signInWithGoogle(presentingViewController: vc)
+                        }
+                    }
+                }) {
+                    HStack {
+                        Image(systemName: "g.circle.fill")
+                            .font(.title2)
+                        Text("Sign in with Google")
+                            .fontWeight(.medium)
+                    }
+                    .foregroundColor(.primary)
+                    .frame(maxWidth: .infinity)
+                    .padding()
+                    .background(Color(.systemBackground))
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 10)
+                            .stroke(Color.gray.opacity(0.5), lineWidth: 1)
+                    )
+                    .cornerRadius(10)
+                }
+                .padding(.horizontal)
+                .disabled(authViewModel.isLoading)
 
                 Spacer()
             }

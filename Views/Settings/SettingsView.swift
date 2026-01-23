@@ -10,6 +10,7 @@ import SwiftUI
 struct SettingsView: View {
     @EnvironmentObject var authViewModel: AuthViewModel
     @StateObject private var familyViewModel = FamilyViewModel()
+    @ObservedObject var calendarViewModel: CalendarViewModel
     @State private var showingFamilySetup = false
     @State private var showingProfileEdit = false
 
@@ -75,6 +76,29 @@ struct SettingsView: View {
 
                         NavigationLink("Family Members (\(familyViewModel.familyMembers.count))") {
                             FamilyMembersView(members: familyViewModel.familyMembers)
+                        }
+                    }
+                }
+
+                Section("Google Calendar") {
+                    NavigationLink {
+                        GoogleCalendarSettingsView(calendarViewModel: calendarViewModel)
+                    } label: {
+                        HStack {
+                            Image(systemName: "calendar.badge.clock")
+                                .foregroundColor(.blue)
+                            VStack(alignment: .leading) {
+                                Text("Google Calendar")
+                                if authViewModel.isGoogleLinked {
+                                    Text("Connected")
+                                        .font(.caption)
+                                        .foregroundColor(.green)
+                                } else {
+                                    Text("Not connected")
+                                        .font(.caption)
+                                        .foregroundColor(.secondary)
+                                }
+                            }
                         }
                     }
                 }

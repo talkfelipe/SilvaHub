@@ -6,5 +6,16 @@
 	<array>
 		<string>remote-notification</string>
 	</array>
+	<key>GIDClientID</key>
+	<string>792860163503-im92i6nfndd2r0h3bqd2n7b0v8a8n5b7.apps.googleusercontent.com</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.792860163503-im92i6nfndd2r0h3bqd2n7b0v8a8n5b7</string>
+			</array>
+		</dict>
+	</array>
 </dict>
 </plist>

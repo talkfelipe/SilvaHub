@@ -16,7 +16,13 @@ class CalendarViewModel: ObservableObject {
     @Published var isLoading = false
     @Published var errorMessage: String?
 
+    // Google Calendar sync state
+    @Published var isSyncing = false
+    @Published var lastSyncDate: Date?
+    @Published var syncError: String?
+
     private let firebaseService = FirebaseService.shared
+    private let calendarSyncService = CalendarSyncService.shared
     private var eventsListener: ListenerRegistration?
 
     func observeEvents(familyId: String) {
@@ -152,6 +158,38 @@ class CalendarViewModel: ObservableObject {
             )
 
             UNUserNotificationCenter.current().add(request)
+        }
+    }
+
+    // MARK: - Google Calendar Sync
+
+    func syncWithGoogleCalendar(userId: String, familyId: String) async {
+        guard !isSyncing else { return }
+
+        isSyncing = true
+        syncError = nil
+
+        do {
+            let result = try await calendarSyncService.performSync(
+                userId: userId,
+                familyId: familyId
+            )
+
+            lastSyncDate = Date()
+            print("Sync completed: \(result.imported) new, \(result.updated) updated")
+        } catch {
+            syncError = error.localizedDescription
+            print("Sync failed: \(error.localizedDescription)")
+        }
+
+        isSyncing = false
+    }
+
+    func clearSyncedEvents(familyId: String) async {
+        do {
+            try await calendarSyncService.deleteSyncedEvents(familyId: familyId)
+        } catch {
+            errorMessage = "Failed to clear synced events"
         }
     }
 

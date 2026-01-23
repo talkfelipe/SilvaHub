@@ -7,6 +7,7 @@
 
 import SwiftUI
 import FirebaseCore
+import GoogleSignIn
 
 // AppDelegate to handle Firebase configuration properly
 class AppDelegate: NSObject, UIApplicationDelegate {
@@ -17,6 +18,13 @@ class AppDelegate: NSObject, UIApplicationDelegate {
         // Verify Firebase initialized successfully
         if FirebaseApp.app() != nil {
             print("✅ Firebase initialized successfully")
+        }
+
+        // Configure Google Sign-In with client ID from Info.plist
+        if let clientID = Bundle.main.object(forInfoDictionaryKey: "GIDClientID") as? String {
+            let config = GIDConfiguration(clientID: clientID)
+            GIDSignIn.sharedInstance.configuration = config
+            print("✅ Google Sign-In configured successfully")
         }
 
         return true
@@ -32,6 +40,9 @@ struct SilvaHubApp: App {
         WindowGroup {
             ContentView()
                 .environmentObject(authViewModel)
+                .onOpenURL { url in
+                    GIDSignIn.sharedInstance.handle(url)
+                }
         }
     }
 }

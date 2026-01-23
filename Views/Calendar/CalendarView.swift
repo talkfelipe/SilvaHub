@@ -265,10 +265,18 @@ struct EventRow: View {
 
             Spacer()
 
-            if event.recurrence != .none {
-                Image(systemName: "repeat")
-                    .foregroundColor(.secondary)
-                    .font(.caption)
+            VStack(spacing: 4) {
+                if event.syncSource == .googleCalendar {
+                    Image(systemName: "g.circle.fill")
+                        .foregroundColor(.blue)
+                        .font(.caption)
+                }
+
+                if event.recurrence != .none {
+                    Image(systemName: "repeat")
+                        .foregroundColor(.secondary)
+                        .font(.caption)
+                }
             }
         }
         .padding()

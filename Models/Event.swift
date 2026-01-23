@@ -40,6 +40,11 @@ enum RecurrenceType: String, Codable {
     case yearly = "Yearly"
 }
 
+enum SyncSource: String, Codable {
+    case local
+    case googleCalendar
+}
+
 struct CalendarEvent: Identifiable, Codable {
     @DocumentID var id: String?
     var title: String
@@ -59,6 +64,12 @@ struct CalendarEvent: Identifiable, Codable {
     var createdAt: Date
     var updatedAt: Date
 
+    // Google Calendar sync tracking fields
+    var googleCalendarEventId: String?  // Google's event ID
+    var googleCalendarId: String?       // Calendar ID (e.g., "primary")
+    var syncSource: SyncSource          // .local or .googleCalendar
+    var lastSyncedAt: Date?
+
     enum CodingKeys: String, CodingKey {
         case id
         case title
@@ -77,6 +88,54 @@ struct CalendarEvent: Identifiable, Codable {
         case recurrenceEndDate
         case createdAt
         case updatedAt
+        case googleCalendarEventId
+        case googleCalendarId
+        case syncSource
+        case lastSyncedAt
+    }
+
+    init(id: String? = nil,
+         title: String,
+         description: String,
+         startDate: Date,
+         endDate: Date,
+         isAllDay: Bool,
+         category: EventCategory,
+         createdBy: String,
+         familyId: String,
+         attendeeIds: [String],
+         location: String? = nil,
+         reminderMinutes: Int? = nil,
+         notes: String? = nil,
+         recurrence: RecurrenceType,
+         recurrenceEndDate: Date? = nil,
+         createdAt: Date,
+         updatedAt: Date,
+         googleCalendarEventId: String? = nil,
+         googleCalendarId: String? = nil,
+         syncSource: SyncSource = .local,
+         lastSyncedAt: Date? = nil) {
+        self.id = id
+        self.title = title
+        self.description = description
+        self.startDate = startDate
+        self.endDate = endDate
+        self.isAllDay = isAllDay
+        self.category = category
+        self.createdBy = createdBy
+        self.familyId = familyId
+        self.attendeeIds = attendeeIds
+        self.location = location
+        self.reminderMinutes = reminderMinutes
+        self.notes = notes
+        self.recurrence = recurrence
+        self.recurrenceEndDate = recurrenceEndDate
+        self.createdAt = createdAt
+        self.updatedAt = updatedAt
+        self.googleCalendarEventId = googleCalendarEventId
+        self.googleCalendarId = googleCalendarId
+        self.syncSource = syncSource
+        self.lastSyncedAt = lastSyncedAt
     }
 }
 

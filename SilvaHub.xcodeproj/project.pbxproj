@@ -7,6 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		55D3E08C2F21E30000B02A0E /* CalendarSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55D3E08D2F21E30000B02A0E /* CalendarSyncService.swift */; };
+		55D3E08E2F21E30000B02A0E /* GoogleAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55D3E08F2F21E30000B02A0E /* GoogleAuthService.swift */; };
+		55D3E0902F21E30000B02A0E /* GoogleCalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55D3E0912F21E30000B02A0E /* GoogleCalendarService.swift */; };
+		55D3E0922F21E30000B02A0E /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55D3E0932F21E30000B02A0E /* KeychainService.swift */; };
+		55D3E0942F21E30000B02A0E /* GoogleCalendarSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55D3E0952F21E30000B02A0E /* GoogleCalendarSettingsView.swift */; };
 		55B56C6E2F20650800E5D597 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C6D2F20650800E5D597 /* ContentView.swift */; };
 		55B56C712F20654C00E5D597 /* SilvaHubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C702F20654C00E5D597 /* SilvaHubApp.swift */; };
 		55B56C762F20658000E5D597 /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B56C742F20658000E5D597 /* FirebaseService.swift */; };
@@ -29,9 +34,16 @@
 		55B56CA42F206B1A00E5D597 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 55B56CA32F206B1A00E5D597 /* GoogleService-Info.plist */; };
 		55B56CA72F206DF800E5D597 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 55B56CA62F206DF800E5D597 /* FirebaseAuth */; };
 		55B56CA92F206DF800E5D597 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 55B56CA82F206DF800E5D597 /* FirebaseFirestore */; };
+		55D3E0892F21E2B400B02A0E /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 55D3E0882F21E2B400B02A0E /* GoogleSignIn */; };
+		55D3E08B2F21E2B400B02A0E /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 55D3E08A2F21E2B400B02A0E /* GoogleSignInSwift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		55D3E08D2F21E30000B02A0E /* CalendarSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarSyncService.swift; sourceTree = "<group>"; };
+		55D3E08F2F21E30000B02A0E /* GoogleAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleAuthService.swift; sourceTree = "<group>"; };
+		55D3E0912F21E30000B02A0E /* GoogleCalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleCalendarService.swift; sourceTree = "<group>"; };
+		55D3E0932F21E30000B02A0E /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		55D3E0952F21E30000B02A0E /* GoogleCalendarSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleCalendarSettingsView.swift; sourceTree = "<group>"; };
 		55B56C5F2F20640900E5D597 /* SilvaHub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SilvaHub.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		55B56C6D2F20650800E5D597 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		55B56C6F2F20653500E5D597 /* SilvaHub-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "SilvaHub-Bridging-Header.h"; sourceTree = "<group>"; };
@@ -65,6 +77,8 @@
 			files = (
 				55B56CA72F206DF800E5D597 /* FirebaseAuth in Frameworks */,
 				55B56CA92F206DF800E5D597 /* FirebaseFirestore in Frameworks */,
+				55D3E0892F21E2B400B02A0E /* GoogleSignIn in Frameworks */,
+				55D3E08B2F21E2B400B02A0E /* GoogleSignInSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -100,7 +114,11 @@
 		55B56C752F20658000E5D597 /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				55D3E08D2F21E30000B02A0E /* CalendarSyncService.swift */,
 				55B56C742F20658000E5D597 /* FirebaseService.swift */,
+				55D3E08F2F21E30000B02A0E /* GoogleAuthService.swift */,
+				55D3E0912F21E30000B02A0E /* GoogleCalendarService.swift */,
+				55D3E0932F21E30000B02A0E /* KeychainService.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -162,6 +180,7 @@
 		55B56C8F2F2065A800E5D597 /* Settings */ = {
 			isa = PBXGroup;
 			children = (
+				55D3E0952F21E30000B02A0E /* GoogleCalendarSettingsView.swift */,
 				55B56C8E2F2065A800E5D597 /* SettingsView.swift */,
 			);
 			path = Settings;
@@ -208,6 +227,8 @@
 			packageProductDependencies = (
 				55B56CA62F206DF800E5D597 /* FirebaseAuth */,
 				55B56CA82F206DF800E5D597 /* FirebaseFirestore */,
+				55D3E0882F21E2B400B02A0E /* GoogleSignIn */,
+				55D3E08A2F21E2B400B02A0E /* GoogleSignInSwift */,
 			);
 			productName = SilvaHub;
 			productReference = 55B56C5F2F20640900E5D597 /* SilvaHub.app */;
@@ -240,6 +261,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				55B56CA52F206DF800E5D597 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				55D3E0872F21E2B400B02A0E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 55B56C602F20640900E5D597 /* Products */;
@@ -267,6 +289,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				55D3E08C2F21E30000B02A0E /* CalendarSyncService.swift in Sources */,
+				55D3E08E2F21E30000B02A0E /* GoogleAuthService.swift in Sources */,
+				55D3E0902F21E30000B02A0E /* GoogleCalendarService.swift in Sources */,
+				55D3E0922F21E30000B02A0E /* KeychainService.swift in Sources */,
+				55D3E0942F21E30000B02A0E /* GoogleCalendarSettingsView.swift in Sources */,
 				55B56C6E2F20650800E5D597 /* ContentView.swift in Sources */,
 				55B56C912F2065A800E5D597 /* CalendarView.swift in Sources */,
 				55B56C922F2065A800E5D597 /* LoginView.swift in Sources */,
@@ -514,6 +541,14 @@
 				minimumVersion = 12.8.0;
 			};
 		};
+		55D3E0872F21E2B400B02A0E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.1.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -526,6 +561,16 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 55B56CA52F206DF800E5D597 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseFirestore;
+		};
+		55D3E0882F21E2B400B02A0E /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 55D3E0872F21E2B400B02A0E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		55D3E08A2F21E2B400B02A0E /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 55D3E0872F21E2B400B02A0E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
