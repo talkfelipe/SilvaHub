@@ -7,6 +7,12 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		55NOTE022F24000100NOTES0 /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55NOTE012F24000100NOTES0 /* Note.swift */; };
+		55NOTE042F24000100NOTES0 /* NoteViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55NOTE032F24000100NOTES0 /* NoteViewModel.swift */; };
+		55NOTE062F24000100NOTES0 /* NotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55NOTE052F24000100NOTES0 /* NotesView.swift */; };
+		55NOTE082F24000100NOTES0 /* NoteCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55NOTE072F24000100NOTES0 /* NoteCardView.swift */; };
+		55NOTE0A2F24000100NOTES0 /* AddNoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55NOTE092F24000100NOTES0 /* AddNoteView.swift */; };
+		55NOTE0C2F24000100NOTES0 /* NoteDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55NOTE0B2F24000100NOTES0 /* NoteDetailView.swift */; };
 		55D3E08C2F21E30000B02A0E /* CalendarSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55D3E08D2F21E30000B02A0E /* CalendarSyncService.swift */; };
 		55D3E08E2F21E30000B02A0E /* GoogleAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55D3E08F2F21E30000B02A0E /* GoogleAuthService.swift */; };
 		55D3E0902F21E30000B02A0E /* GoogleCalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55D3E0912F21E30000B02A0E /* GoogleCalendarService.swift */; };
@@ -39,6 +45,12 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		55NOTE012F24000100NOTES0 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
+		55NOTE032F24000100NOTES0 /* NoteViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteViewModel.swift; sourceTree = "<group>"; };
+		55NOTE052F24000100NOTES0 /* NotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesView.swift; sourceTree = "<group>"; };
+		55NOTE072F24000100NOTES0 /* NoteCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteCardView.swift; sourceTree = "<group>"; };
+		55NOTE092F24000100NOTES0 /* AddNoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddNoteView.swift; sourceTree = "<group>"; };
+		55NOTE0B2F24000100NOTES0 /* NoteDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteDetailView.swift; sourceTree = "<group>"; };
 		55D3E08D2F21E30000B02A0E /* CalendarSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarSyncService.swift; sourceTree = "<group>"; };
 		55D3E08F2F21E30000B02A0E /* GoogleAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleAuthService.swift; sourceTree = "<group>"; };
 		55D3E0912F21E30000B02A0E /* GoogleCalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleCalendarService.swift; sourceTree = "<group>"; };
@@ -138,6 +150,7 @@
 				55B56C7B2F20659D00E5D597 /* CalendarViewModel.swift */,
 				55B56C7C2F20659D00E5D597 /* FamilyViewModel.swift */,
 				55B56C7D2F20659D00E5D597 /* FinanceViewModel.swift */,
+				55NOTE032F24000100NOTES0 /* NoteViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -186,6 +199,17 @@
 			path = Settings;
 			sourceTree = "<group>";
 		};
+		55NOTE0D2F24000100NOTES0 /* Notes */ = {
+			isa = PBXGroup;
+			children = (
+				55NOTE092F24000100NOTES0 /* AddNoteView.swift */,
+				55NOTE072F24000100NOTES0 /* NoteCardView.swift */,
+				55NOTE0B2F24000100NOTES0 /* NoteDetailView.swift */,
+				55NOTE052F24000100NOTES0 /* NotesView.swift */,
+			);
+			path = Notes;
+			sourceTree = "<group>";
+		};
 		55B56C902F2065A800E5D597 /* Views */ = {
 			isa = PBXGroup;
 			children = (
@@ -193,6 +217,7 @@
 				55B56C882F2065A800E5D597 /* Calendar */,
 				55B56C892F2065A800E5D597 /* Components */,
 				55B56C8D2F2065A800E5D597 /* Finance */,
+				55NOTE0D2F24000100NOTES0 /* Notes */,
 				55B56C8F2F2065A800E5D597 /* Settings */,
 			);
 			path = Views;
@@ -203,6 +228,7 @@
 			children = (
 				55B56C992F2065B300E5D597 /* Event.swift */,
 				55B56C9A2F2065B300E5D597 /* Finance.swift */,
+				55NOTE012F24000100NOTES0 /* Note.swift */,
 				55B56C9B2F2065B300E5D597 /* User.swift */,
 			);
 			path = Models;
@@ -289,6 +315,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				55NOTE022F24000100NOTES0 /* Note.swift in Sources */,
+				55NOTE042F24000100NOTES0 /* NoteViewModel.swift in Sources */,
+				55NOTE062F24000100NOTES0 /* NotesView.swift in Sources */,
+				55NOTE082F24000100NOTES0 /* NoteCardView.swift in Sources */,
+				55NOTE0A2F24000100NOTES0 /* AddNoteView.swift in Sources */,
+				55NOTE0C2F24000100NOTES0 /* NoteDetailView.swift in Sources */,
 				55D3E08C2F21E30000B02A0E /* CalendarSyncService.swift in Sources */,
 				55D3E08E2F21E30000B02A0E /* GoogleAuthService.swift in Sources */,
 				55D3E0902F21E30000B02A0E /* GoogleCalendarService.swift in Sources */,

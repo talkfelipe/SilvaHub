@@ -209,4 +209,45 @@ class FirebaseService {
 
         return snapshot.documents.compactMap { try? $0.data(as: Budget.self) }
     }
+
+    // MARK: - Note Operations
+    func createNote(_ note: Note) async throws -> String {
+        let docRef = try db.collection("notes").addDocument(from: note)
+        return docRef.documentID
+    }
+
+    func updateNote(_ note: Note) async throws {
+        guard let noteId = note.id else { return }
+        try db.collection("notes").document(noteId).setData(from: note)
+    }
+
+    func deleteNote(noteId: String) async throws {
+        try await db.collection("notes").document(noteId).delete()
+    }
+
+    func getNotes(familyId: String, includeArchived: Bool = false) async throws -> [Note] {
+        var query: Query = db.collection("notes")
+            .whereField("familyId", isEqualTo: familyId)
+
+        if !includeArchived {
+            query = query.whereField("isArchived", isEqualTo: false)
+        }
+
+        let snapshot = try await query
+            .order(by: "updatedAt", descending: true)
+            .getDocuments()
+
+        return snapshot.documents.compactMap { try? $0.data(as: Note.self) }
+    }
+
+    func observeNotes(familyId: String, completion: @escaping ([Note]) -> Void) -> ListenerRegistration {
+        return db.collection("notes")
+            .whereField("familyId", isEqualTo: familyId)
+            .whereField("isArchived", isEqualTo: false)
+            .addSnapshotListener { snapshot, error in
+                guard let documents = snapshot?.documents else { return }
+                let notes = documents.compactMap { try? $0.data(as: Note.self) }
+                completion(notes)
+            }
+    }
 }

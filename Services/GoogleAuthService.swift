@@ -15,8 +15,13 @@ class GoogleAuthService {
 
     private let keychainService = KeychainService.shared
 
-    // Google Calendar read-only scope
+    // Google API scopes
     private let calendarScope = "https://www.googleapis.com/auth/calendar.readonly"
+    private let tasksScope = "https://www.googleapis.com/auth/tasks.readonly"
+
+    private var allScopes: [String] {
+        [calendarScope, tasksScope]
+    }
 
     private init() {}
 
@@ -25,10 +30,13 @@ class GoogleAuthService {
     func signInWithGoogle(presentingViewController: UIViewController) async throws -> AuthCredential {
         return try await withCheckedThrowingContinuation { continuation in
             DispatchQueue.main.async {
+                // Ensure the presenting view's window is key and visible
+                presentingViewController.view.window?.makeKeyAndVisible()
+
                 GIDSignIn.sharedInstance.signIn(
                     withPresenting: presentingViewController,
                     hint: nil,
-                    additionalScopes: [self.calendarScope]
+                    additionalScopes: self.allScopes
                 ) { result, error in
                     if let error = error {
                         continuation.resume(throwing: error)
@@ -67,10 +75,13 @@ class GoogleAuthService {
     func linkGoogleAccount(presentingViewController: UIViewController) async throws -> (credential: AuthCredential, googleUserId: String, googleEmail: String) {
         return try await withCheckedThrowingContinuation { continuation in
             DispatchQueue.main.async {
+                // Ensure the presenting view's window is key and visible
+                presentingViewController.view.window?.makeKeyAndVisible()
+
                 GIDSignIn.sharedInstance.signIn(
                     withPresenting: presentingViewController,
                     hint: nil,
-                    additionalScopes: [self.calendarScope]
+                    additionalScopes: self.allScopes
                 ) { result, error in
                     if let error = error {
                         continuation.resume(throwing: error)
@@ -186,6 +197,13 @@ class GoogleAuthService {
             return false
         }
         return user.grantedScopes?.contains(calendarScope) ?? false
+    }
+
+    func hasTasksScope() -> Bool {
+        guard let user = GIDSignIn.sharedInstance.currentUser else {
+            return false
+        }
+        return user.grantedScopes?.contains(tasksScope) ?? false
     }
 }
 

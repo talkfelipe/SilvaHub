@@ -26,12 +26,18 @@ struct MainTabView: View {
     @StateObject private var calendarViewModel = CalendarViewModel()
     @StateObject private var financeViewModel = FinanceViewModel()
     @StateObject private var familyViewModel = FamilyViewModel()
+    @StateObject private var noteViewModel = NoteViewModel()
 
     var body: some View {
         TabView {
             CalendarView(viewModel: calendarViewModel, familyViewModel: familyViewModel)
                 .tabItem {
                     Label("Calendar", systemImage: "calendar")
+                }
+
+            NotesView(viewModel: noteViewModel)
+                .tabItem {
+                    Label("Notes", systemImage: "note.text")
                 }
 
             FinanceView(viewModel: financeViewModel)
@@ -48,6 +54,7 @@ struct MainTabView: View {
             // Preload data for all tabs when familyId becomes available
             if let familyId = authViewModel.currentUser?.familyId {
                 calendarViewModel.observeEvents(familyId: familyId)
+                noteViewModel.observeNotes(familyId: familyId)
                 financeViewModel.observeTransactions(familyId: familyId)
                 await financeViewModel.loadMonthData(familyId: familyId)
                 await familyViewModel.loadFamilyMembers(familyId: familyId)
