@@ -25,9 +25,9 @@ class CalendarViewModel: ObservableObject {
     private let calendarSyncService = CalendarSyncService.shared
     private var eventsListener: ListenerRegistration?
 
-    func observeEvents(familyId: String) {
+    func observeEvents(familyId: String, currentUserId: String) {
         eventsListener?.remove()
-        eventsListener = firebaseService.observeEvents(familyId: familyId) { [weak self] events in
+        eventsListener = firebaseService.observeEvents(familyId: familyId, currentUserId: currentUserId) { [weak self] events in
             self?.events = events
         }
     }

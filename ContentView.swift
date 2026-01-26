@@ -52,8 +52,9 @@ struct MainTabView: View {
         }
         .task(id: authViewModel.currentUser?.familyId) {
             // Preload data for all tabs when familyId becomes available
-            if let familyId = authViewModel.currentUser?.familyId {
-                calendarViewModel.observeEvents(familyId: familyId)
+            if let familyId = authViewModel.currentUser?.familyId,
+               let userId = authViewModel.currentUser?.id {
+                calendarViewModel.observeEvents(familyId: familyId, currentUserId: userId)
                 noteViewModel.observeNotes(familyId: familyId)
                 financeViewModel.observeTransactions(familyId: familyId)
                 await financeViewModel.loadMonthData(familyId: familyId)

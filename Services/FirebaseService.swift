@@ -113,13 +113,23 @@ class FirebaseService {
         return snapshot.documents.compactMap { try? $0.data(as: CalendarEvent.self) }
     }
 
-    func observeEvents(familyId: String, completion: @escaping ([CalendarEvent]) -> Void) -> ListenerRegistration {
+    func observeEvents(familyId: String, currentUserId: String, completion: @escaping ([CalendarEvent]) -> Void) -> ListenerRegistration {
         return db.collection("events")
             .whereField("familyId", isEqualTo: familyId)
             .addSnapshotListener { snapshot, error in
                 guard let documents = snapshot?.documents else { return }
-                let events = documents.compactMap { try? $0.data(as: CalendarEvent.self) }
-                completion(events)
+                let allEvents = documents.compactMap { try? $0.data(as: CalendarEvent.self) }
+
+                // Filter events: show local events to all family members,
+                // but Google Calendar events only to the user who owns them
+                let filteredEvents = allEvents.filter { event in
+                    if event.syncSource == .googleCalendar {
+                        return event.createdBy == currentUserId
+                    }
+                    return true // Local events visible to all family members
+                }
+
+                completion(filteredEvents)
             }
     }
 
